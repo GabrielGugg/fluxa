@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build (PyInstaller / Inno Setup)
+build/
+dist/
+Output/
+*.spec.bak
+
+# SO / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Arquivos temporários do Fluxa
+*.tmp

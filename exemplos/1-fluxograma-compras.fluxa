@@ -1,0 +1,727 @@
+{
+ "app": "Fluxa",
+ "version": 1,
+ "pages": [
+  {
+   "name": "Página 1",
+   "items": [
+    {
+     "type": "shape",
+     "id": "e30ddbc80643",
+     "shape": "lane_h",
+     "x": 395.0,
+     "y": 410.0,
+     "w": 750.0,
+     "h": 160.0,
+     "rot": 0.0,
+     "z": -2.0,
+     "style": {
+      "fill": "#F8FAFC",
+      "stroke": "#94A3B8",
+      "width": 1.2,
+      "dash": "solid",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 10,
+      "bold": true,
+      "italic": false,
+      "align": "center"
+     },
+     "text": "Financeiro",
+     "group": null
+    },
+    {
+     "type": "shape",
+     "id": "f6deff7bae63",
+     "shape": "lane_h",
+     "x": 395.0,
+     "y": 250.0,
+     "w": 750.0,
+     "h": 160.0,
+     "rot": 0.0,
+     "z": -1.0,
+     "style": {
+      "fill": "#F8FAFC",
+      "stroke": "#94A3B8",
+      "width": 1.2,
+      "dash": "solid",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 10,
+      "bold": true,
+      "italic": false,
+      "align": "center"
+     },
+     "text": "Compras",
+     "group": null
+    },
+    {
+     "type": "shape",
+     "id": "a3a69233f809",
+     "shape": "lane_h",
+     "x": 395.0,
+     "y": 90.0,
+     "w": 750.0,
+     "h": 160.0,
+     "rot": 0.0,
+     "z": 0.0,
+     "style": {
+      "fill": "#F8FAFC",
+      "stroke": "#94A3B8",
+      "width": 1.2,
+      "dash": "solid",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 10,
+      "bold": true,
+      "italic": false,
+      "align": "center"
+     },
+     "text": "Solicitante",
+     "group": null
+    },
+    {
+     "type": "shape",
+     "id": "bd41317daa43",
+     "shape": "fc_terminator",
+     "x": 110.0,
+     "y": 90.0,
+     "w": 120.0,
+     "h": 50.0,
+     "rot": 0.0,
+     "z": 1.0,
+     "style": {
+      "fill": "#E0ECFF",
+      "stroke": "#2B4C7E",
+      "width": 1.5,
+      "dash": "solid",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 10,
+      "bold": false,
+      "italic": false,
+      "align": "center"
+     },
+     "text": "Início",
+     "group": null
+    },
+    {
+     "type": "shape",
+     "id": "9853c60e84ee",
+     "shape": "fc_process",
+     "x": 250.0,
+     "y": 90.0,
+     "w": 120.0,
+     "h": 60.0,
+     "rot": 0.0,
+     "z": 2.0,
+     "style": {
+      "fill": "#E0ECFF",
+      "stroke": "#2B4C7E",
+      "width": 1.5,
+      "dash": "solid",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 10,
+      "bold": false,
+      "italic": false,
+      "align": "center"
+     },
+     "text": "Preencher requisição",
+     "group": null
+    },
+    {
+     "type": "shape",
+     "id": "844968140b29",
+     "shape": "fc_process",
+     "x": 250.0,
+     "y": 250.0,
+     "w": 120.0,
+     "h": 60.0,
+     "rot": 0.0,
+     "z": 3.0,
+     "style": {
+      "fill": "#E0ECFF",
+      "stroke": "#2B4C7E",
+      "width": 1.5,
+      "dash": "solid",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 10,
+      "bold": false,
+      "italic": false,
+      "align": "center"
+     },
+     "text": "Analisar requisição",
+     "group": null
+    },
+    {
+     "type": "shape",
+     "id": "1de9c961ad76",
+     "shape": "fc_decision",
+     "x": 430.0,
+     "y": 250.0,
+     "w": 120.0,
+     "h": 80.0,
+     "rot": 0.0,
+     "z": 4.0,
+     "style": {
+      "fill": "#E0ECFF",
+      "stroke": "#2B4C7E",
+      "width": 1.5,
+      "dash": "solid",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 10,
+      "bold": false,
+      "italic": false,
+      "align": "center"
+     },
+     "text": "Aprovada?",
+     "group": null
+    },
+    {
+     "type": "shape",
+     "id": "a480031a8335",
+     "shape": "fc_decision",
+     "x": 430.0,
+     "y": 410.0,
+     "w": 120.0,
+     "h": 80.0,
+     "rot": 0.0,
+     "z": 5.0,
+     "style": {
+      "fill": "#E0ECFF",
+      "stroke": "#2B4C7E",
+      "width": 1.5,
+      "dash": "solid",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 10,
+      "bold": false,
+      "italic": false,
+      "align": "center"
+     },
+     "text": "Há orçamento?",
+     "group": null
+    },
+    {
+     "type": "shape",
+     "id": "04dddbf9d122",
+     "shape": "fc_process",
+     "x": 590.0,
+     "y": 410.0,
+     "w": 120.0,
+     "h": 60.0,
+     "rot": 0.0,
+     "z": 11.0,
+     "style": {
+      "fill": "#E0ECFF",
+      "stroke": "#2B4C7E",
+      "width": 1.5,
+      "dash": "solid",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 10,
+      "bold": false,
+      "italic": false,
+      "align": "center"
+     },
+     "text": "Emitir pedido de compra",
+     "group": null
+    },
+    {
+     "type": "shape",
+     "id": "d96a6fc6dd85",
+     "shape": "fc_document",
+     "x": 590.0,
+     "y": 250.0,
+     "w": 120.0,
+     "h": 70.0,
+     "rot": 0.0,
+     "z": 12.0,
+     "style": {
+      "fill": "#E0ECFF",
+      "stroke": "#2B4C7E",
+      "width": 1.5,
+      "dash": "solid",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 10,
+      "bold": false,
+      "italic": false,
+      "align": "center"
+     },
+     "text": "Pedido de compra",
+     "group": null
+    },
+    {
+     "type": "shape",
+     "id": "819e2bd15fd6",
+     "shape": "fc_terminator",
+     "x": 590.0,
+     "y": 90.0,
+     "w": 120.0,
+     "h": 50.0,
+     "rot": 0.0,
+     "z": 13.0,
+     "style": {
+      "fill": "#E0ECFF",
+      "stroke": "#2B4C7E",
+      "width": 1.5,
+      "dash": "solid",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 10,
+      "bold": false,
+      "italic": false,
+      "align": "center"
+     },
+     "text": "Fim",
+     "group": null
+    },
+    {
+     "type": "shape",
+     "id": "6f14da6dd840",
+     "shape": "fc_terminator",
+     "x": 190.0,
+     "y": 410.0,
+     "w": 120.0,
+     "h": 50.0,
+     "rot": 0.0,
+     "z": 14.0,
+     "style": {
+      "fill": "#E0ECFF",
+      "stroke": "#2B4C7E",
+      "width": 1.5,
+      "dash": "solid",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 10,
+      "bold": false,
+      "italic": false,
+      "align": "center"
+     },
+     "text": "Requisição cancelada",
+     "group": null
+    },
+    {
+     "type": "shape",
+     "id": "34c3e38b6476",
+     "shape": "fc_database",
+     "x": 710.0,
+     "y": 410.0,
+     "w": 90.0,
+     "h": 80.0,
+     "rot": 0.0,
+     "z": 19.0,
+     "style": {
+      "fill": "#E0ECFF",
+      "stroke": "#2B4C7E",
+      "width": 1.5,
+      "dash": "solid",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 10,
+      "bold": false,
+      "italic": false,
+      "align": "center"
+     },
+     "text": "ERP",
+     "group": null
+    },
+    {
+     "type": "connector",
+     "id": "0f9322c6dd58",
+     "style": {
+      "stroke": "#334155",
+      "width": 1.5,
+      "dash": "solid",
+      "routing": "orthogonal",
+      "start": "none",
+      "end": "arrow",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 9,
+      "bold": false,
+      "italic": false
+     },
+     "text": "",
+     "start_text": "",
+     "end_text": "",
+     "bend": 0.0,
+     "z": 20.0,
+     "group": null,
+     "chosen": [
+      1,
+      3
+     ],
+     "src": {
+      "id": "04dddbf9d122",
+      "port": 1,
+      "x": 650.0,
+      "y": 410.0
+     },
+     "dst": {
+      "id": "34c3e38b6476",
+      "port": null,
+      "x": 665.0,
+      "y": 410.0
+     }
+    },
+    {
+     "type": "connector",
+     "id": "1df53fcd747f",
+     "style": {
+      "stroke": "#334155",
+      "width": 1.5,
+      "dash": "solid",
+      "routing": "orthogonal",
+      "start": "none",
+      "end": "arrow",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 9,
+      "bold": false,
+      "italic": false
+     },
+     "text": "",
+     "start_text": "",
+     "end_text": "",
+     "bend": 0.0,
+     "z": 18.0,
+     "group": null,
+     "chosen": [
+      0,
+      2
+     ],
+     "src": {
+      "id": "d96a6fc6dd85",
+      "port": 0,
+      "x": 590.0,
+      "y": 215.0
+     },
+     "dst": {
+      "id": "819e2bd15fd6",
+      "port": null,
+      "x": 590.0,
+      "y": 115.0
+     }
+    },
+    {
+     "type": "connector",
+     "id": "e4e2ee7575ca",
+     "style": {
+      "stroke": "#334155",
+      "width": 1.5,
+      "dash": "solid",
+      "routing": "orthogonal",
+      "start": "none",
+      "end": "arrow",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 9,
+      "bold": false,
+      "italic": false
+     },
+     "text": "",
+     "start_text": "",
+     "end_text": "",
+     "bend": 0.0,
+     "z": 17.0,
+     "group": null,
+     "chosen": [
+      0,
+      2
+     ],
+     "src": {
+      "id": "04dddbf9d122",
+      "port": 0,
+      "x": 590.0,
+      "y": 380.0
+     },
+     "dst": {
+      "id": "d96a6fc6dd85",
+      "port": null,
+      "x": 590.0,
+      "y": 285.0
+     }
+    },
+    {
+     "type": "connector",
+     "id": "5a7a7a6038f0",
+     "style": {
+      "stroke": "#334155",
+      "width": 1.5,
+      "dash": "solid",
+      "routing": "orthogonal",
+      "start": "none",
+      "end": "arrow",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 9,
+      "bold": false,
+      "italic": false
+     },
+     "text": "Não",
+     "start_text": "",
+     "end_text": "",
+     "bend": 0.0,
+     "z": 16.0,
+     "group": null,
+     "chosen": [
+      3,
+      1
+     ],
+     "src": {
+      "id": "a480031a8335",
+      "port": 3,
+      "x": 370.0,
+      "y": 410.0
+     },
+     "dst": {
+      "id": "6f14da6dd840",
+      "port": null,
+      "x": 250.0,
+      "y": 410.0
+     }
+    },
+    {
+     "type": "connector",
+     "id": "e4f124e8ec6d",
+     "style": {
+      "stroke": "#334155",
+      "width": 1.5,
+      "dash": "solid",
+      "routing": "orthogonal",
+      "start": "none",
+      "end": "arrow",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 9,
+      "bold": false,
+      "italic": false
+     },
+     "text": "Sim",
+     "start_text": "",
+     "end_text": "",
+     "bend": 0.0,
+     "z": 15.0,
+     "group": null,
+     "chosen": [
+      1,
+      3
+     ],
+     "src": {
+      "id": "a480031a8335",
+      "port": 1,
+      "x": 490.0,
+      "y": 410.0
+     },
+     "dst": {
+      "id": "04dddbf9d122",
+      "port": null,
+      "x": 530.0,
+      "y": 410.0
+     }
+    },
+    {
+     "type": "connector",
+     "id": "454c07afe9ea",
+     "style": {
+      "stroke": "#334155",
+      "width": 1.5,
+      "dash": "solid",
+      "routing": "orthogonal",
+      "start": "none",
+      "end": "arrow",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 9,
+      "bold": false,
+      "italic": false
+     },
+     "text": "Não",
+     "start_text": "",
+     "end_text": "",
+     "bend": 0.0,
+     "z": 10.0,
+     "group": null,
+     "chosen": [
+      0,
+      1
+     ],
+     "src": {
+      "id": "1de9c961ad76",
+      "port": 0,
+      "x": 430.0,
+      "y": 210.0
+     },
+     "dst": {
+      "id": "9853c60e84ee",
+      "port": null,
+      "x": 310.0,
+      "y": 90.0
+     }
+    },
+    {
+     "type": "connector",
+     "id": "66463f3c1ceb",
+     "style": {
+      "stroke": "#334155",
+      "width": 1.5,
+      "dash": "solid",
+      "routing": "orthogonal",
+      "start": "none",
+      "end": "arrow",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 9,
+      "bold": false,
+      "italic": false
+     },
+     "text": "Sim",
+     "start_text": "",
+     "end_text": "",
+     "bend": 0.0,
+     "z": 9.0,
+     "group": null,
+     "chosen": [
+      2,
+      0
+     ],
+     "src": {
+      "id": "1de9c961ad76",
+      "port": 2,
+      "x": 430.0,
+      "y": 290.0
+     },
+     "dst": {
+      "id": "a480031a8335",
+      "port": null,
+      "x": 430.0,
+      "y": 370.0
+     }
+    },
+    {
+     "type": "connector",
+     "id": "550d423e6b52",
+     "style": {
+      "stroke": "#334155",
+      "width": 1.5,
+      "dash": "solid",
+      "routing": "orthogonal",
+      "start": "none",
+      "end": "arrow",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 9,
+      "bold": false,
+      "italic": false
+     },
+     "text": "",
+     "start_text": "",
+     "end_text": "",
+     "bend": 0.0,
+     "z": 8.0,
+     "group": null,
+     "chosen": [
+      1,
+      3
+     ],
+     "src": {
+      "id": "844968140b29",
+      "port": 1,
+      "x": 310.0,
+      "y": 250.0
+     },
+     "dst": {
+      "id": "1de9c961ad76",
+      "port": null,
+      "x": 370.0,
+      "y": 250.0
+     }
+    },
+    {
+     "type": "connector",
+     "id": "1eecaeaca88d",
+     "style": {
+      "stroke": "#334155",
+      "width": 1.5,
+      "dash": "solid",
+      "routing": "orthogonal",
+      "start": "none",
+      "end": "arrow",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 9,
+      "bold": false,
+      "italic": false
+     },
+     "text": "",
+     "start_text": "",
+     "end_text": "",
+     "bend": 0.0,
+     "z": 7.0,
+     "group": null,
+     "chosen": [
+      2,
+      0
+     ],
+     "src": {
+      "id": "9853c60e84ee",
+      "port": 2,
+      "x": 250.0,
+      "y": 120.0
+     },
+     "dst": {
+      "id": "844968140b29",
+      "port": null,
+      "x": 250.0,
+      "y": 220.0
+     }
+    },
+    {
+     "type": "connector",
+     "id": "825acdb2f3b7",
+     "style": {
+      "stroke": "#334155",
+      "width": 1.5,
+      "dash": "solid",
+      "routing": "orthogonal",
+      "start": "none",
+      "end": "arrow",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 9,
+      "bold": false,
+      "italic": false
+     },
+     "text": "",
+     "start_text": "",
+     "end_text": "",
+     "bend": 0.0,
+     "z": 6.0,
+     "group": null,
+     "chosen": [
+      1,
+      3
+     ],
+     "src": {
+      "id": "bd41317daa43",
+      "port": 1,
+      "x": 170.0,
+      "y": 90.0
+     },
+     "dst": {
+      "id": "9853c60e84ee",
+      "port": null,
+      "x": 190.0,
+      "y": 90.0
+     }
+    }
+   ]
+  }
+ ],
+ "resources": {}
+}

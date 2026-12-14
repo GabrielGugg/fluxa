@@ -1,0 +1,736 @@
+{
+ "app": "Fluxa",
+ "version": 1,
+ "pages": [
+  {
+   "name": "Página 1",
+   "items": [
+    {
+     "type": "shape",
+     "id": "77feb86c856d",
+     "shape": "uml_class",
+     "x": 205.0,
+     "y": 326.0,
+     "w": 330.0,
+     "h": 168.0,
+     "rot": 0.0,
+     "z": 1.0,
+     "style": {
+      "fill": "#FFFFFF",
+      "stroke": "#334155",
+      "width": 1.5,
+      "dash": "solid",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 10,
+      "bold": false,
+      "italic": false,
+      "align": "center"
+     },
+     "text": "Pedido",
+     "group": null,
+     "attrs": "- numero: int\n- dataHora: LocalDateTime\n- status: StatusPedido\n- total: BigDecimal",
+     "methods": "+ adicionarItem(prato: Prato, quantidade: int, observacao: String): void\n+ calcularTotal(): BigDecimal\n+ fechar(): void"
+    },
+    {
+     "type": "shape",
+     "id": "782aa35093be",
+     "shape": "uml_interface",
+     "x": 237.74,
+     "y": 86.0,
+     "w": 395.48,
+     "h": 92.0,
+     "rot": 0.0,
+     "z": 2.0,
+     "style": {
+      "fill": "#F5F3FF",
+      "stroke": "#5B21B6",
+      "width": 1.5,
+      "dash": "solid",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 10,
+      "bold": false,
+      "italic": false,
+      "align": "center"
+     },
+     "text": "<<interface>>\nPagavel",
+     "group": null,
+     "attrs": "",
+     "methods": "+ calcularTotal(): BigDecimal\n+ pagar(forma: FormaPagamento, valor: BigDecimal): boolean"
+    },
+    {
+     "type": "shape",
+     "id": "b98e5e59730b",
+     "shape": "uml_enum",
+     "x": 560.0,
+     "y": 103.0,
+     "w": 160.0,
+     "h": 126.0,
+     "rot": 0.0,
+     "z": 3.0,
+     "style": {
+      "fill": "#ECFDF5",
+      "stroke": "#047857",
+      "width": 1.5,
+      "dash": "solid",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 10,
+      "bold": false,
+      "italic": false,
+      "align": "center"
+     },
+     "text": "<<enumeration>>\nStatusPedido",
+     "group": null,
+     "attrs": "ABERTO\nEM_PREPARO\nPRONTO\nENTREGUE\nCANCELADO",
+     "methods": ""
+    },
+    {
+     "type": "shape",
+     "id": "22b0121ebeff",
+     "shape": "uml_abstract",
+     "x": 984.73,
+     "y": 100.0,
+     "w": 200.56,
+     "h": 120.0,
+     "rot": 0.0,
+     "z": 4.0,
+     "style": {
+      "fill": "#FFFFFF",
+      "stroke": "#334155",
+      "width": 1.5,
+      "dash": "solid",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 10,
+      "bold": false,
+      "italic": true,
+      "align": "center"
+     },
+     "text": "Pessoa",
+     "group": null,
+     "attrs": "# nome: String\n# cpf: String\n# telefone: String",
+     "methods": "+ getNome(): String\n+ {abstract} getPapel(): String"
+    },
+    {
+     "type": "shape",
+     "id": "af295566b27d",
+     "shape": "uml_class",
+     "x": 984.73,
+     "y": 527.0,
+     "w": 249.45,
+     "h": 104.0,
+     "rot": 0.0,
+     "z": 5.0,
+     "style": {
+      "fill": "#FFFFFF",
+      "stroke": "#334155",
+      "width": 1.5,
+      "dash": "solid",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 10,
+      "bold": false,
+      "italic": false,
+      "align": "center"
+     },
+     "text": "Garcom",
+     "group": null,
+     "attrs": "- gorjetas: BigDecimal\n- setor: int",
+     "methods": "+ abrirPedido(cliente: Cliente): Pedido\n+ calcularSalario(): BigDecimal"
+    },
+    {
+     "type": "shape",
+     "id": "c70434d54795",
+     "shape": "uml_abstract",
+     "x": 984.73,
+     "y": 307.0,
+     "w": 269.47,
+     "h": 104.0,
+     "rot": 0.0,
+     "z": 6.0,
+     "style": {
+      "fill": "#FFFFFF",
+      "stroke": "#334155",
+      "width": 1.5,
+      "dash": "solid",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 10,
+      "bold": false,
+      "italic": true,
+      "align": "center"
+     },
+     "text": "Funcionario",
+     "group": null,
+     "attrs": "# matricula: String\n# salarioBase: BigDecimal",
+     "methods": "+ registrarPonto(): void\n+ {abstract} calcularSalario(): BigDecimal"
+    },
+    {
+     "type": "shape",
+     "id": "ffe6b1d16611",
+     "shape": "uml_class",
+     "x": 440.03,
+     "y": 628.0,
+     "w": 217.94,
+     "h": 136.0,
+     "rot": 0.0,
+     "z": 7.0,
+     "style": {
+      "fill": "#FFFFFF",
+      "stroke": "#334155",
+      "width": 1.5,
+      "dash": "solid",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 10,
+      "bold": false,
+      "italic": false,
+      "align": "center"
+     },
+     "text": "Prato",
+     "group": null,
+     "attrs": "- codigo: int\n- nome: String\n- preco: BigDecimal\n- disponivel: boolean",
+     "methods": "+ getPreco(): BigDecimal\n+ setDisponivel(d: boolean): void"
+    },
+    {
+     "type": "shape",
+     "id": "f88cd7f81692",
+     "shape": "uml_class",
+     "x": 720.81,
+     "y": 612.0,
+     "w": 236.38,
+     "h": 104.0,
+     "rot": 0.0,
+     "z": 8.0,
+     "style": {
+      "fill": "#FFFFFF",
+      "stroke": "#334155",
+      "width": 1.5,
+      "dash": "solid",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 10,
+      "bold": false,
+      "italic": false,
+      "align": "center"
+     },
+     "text": "Cardapio",
+     "group": null,
+     "attrs": "- nome: String\n- vigencia: LocalDate",
+     "methods": "+ adicionar(p: Prato): void\n+ buscar(nome: String): List<Prato>"
+    },
+    {
+     "type": "shape",
+     "id": "ac9cc9db493f",
+     "shape": "uml_class",
+     "x": 677.96,
+     "y": 302.0,
+     "w": 235.91,
+     "h": 104.0,
+     "rot": 0.0,
+     "z": 9.0,
+     "style": {
+      "fill": "#FFFFFF",
+      "stroke": "#334155",
+      "width": 1.5,
+      "dash": "solid",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 10,
+      "bold": false,
+      "italic": false,
+      "align": "center"
+     },
+     "text": "Cliente",
+     "group": null,
+     "attrs": "- email: String\n- pontosFidelidade: int",
+     "methods": "+ fazerPedido(mesa: Mesa): Pedido\n+ getPapel(): String"
+    },
+    {
+     "type": "shape",
+     "id": "d934c117b298",
+     "shape": "uml_class",
+     "x": 132.74,
+     "y": 612.0,
+     "w": 185.47,
+     "h": 104.0,
+     "rot": 0.0,
+     "z": 10.0,
+     "style": {
+      "fill": "#FFFFFF",
+      "stroke": "#334155",
+      "width": 1.5,
+      "dash": "solid",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 10,
+      "bold": false,
+      "italic": false,
+      "align": "center"
+     },
+     "text": "ItemPedido",
+     "group": null,
+     "attrs": "- quantidade: int\n- observacao: String\n- precoUnitario: BigDecimal",
+     "methods": "+ getSubtotal(): BigDecimal"
+    },
+    {
+     "type": "shape",
+     "id": "bdfe7d2d3682",
+     "shape": "uml_note",
+     "x": 750.0,
+     "y": 95.0,
+     "w": 140.0,
+     "h": 70.0,
+     "rot": 0.0,
+     "z": 21.0,
+     "style": {
+      "fill": "#FEF9C3",
+      "stroke": "#A16207",
+      "width": 1.5,
+      "dash": "solid",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 10,
+      "bold": false,
+      "italic": false,
+      "align": "center"
+     },
+     "text": "Pedido so pode ser\nfechado se status = PRONTO",
+     "group": null
+    },
+    {
+     "type": "connector",
+     "id": "da5e8c74b9a4",
+     "style": {
+      "stroke": "#334155",
+      "width": 1.5,
+      "dash": "dash",
+      "routing": "orthogonal",
+      "start": "none",
+      "end": "none",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 9,
+      "bold": false,
+      "italic": false
+     },
+     "text": "",
+     "start_text": "",
+     "end_text": "",
+     "bend": 0.0,
+     "z": 22.0,
+     "group": null,
+     "chosen": [
+      3,
+      1
+     ],
+     "src": {
+      "id": "bdfe7d2d3682",
+      "port": null,
+      "x": 680.0,
+      "y": 95.0
+     },
+     "dst": {
+      "id": "b98e5e59730b",
+      "port": null,
+      "x": 640.0,
+      "y": 103.0
+     }
+    },
+    {
+     "type": "connector",
+     "id": "140482f33a3c",
+     "style": {
+      "stroke": "#334155",
+      "width": 1.5,
+      "dash": "solid",
+      "routing": "orthogonal",
+      "start": "none",
+      "end": "none",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 9,
+      "bold": false,
+      "italic": false
+     },
+     "text": "atende",
+     "start_text": "1",
+     "end_text": "0..*",
+     "bend": 0.0,
+     "z": 20.0,
+     "group": null,
+     "chosen": [
+      3,
+      9
+     ],
+     "src": {
+      "id": "af295566b27d",
+      "port": 3,
+      "x": 860.0,
+      "y": 527.0
+     },
+     "dst": {
+      "id": "77feb86c856d",
+      "port": 9,
+      "x": 287.5,
+      "y": 410.0
+     }
+    },
+    {
+     "type": "connector",
+     "id": "2dbd2c6d4d49",
+     "style": {
+      "stroke": "#334155",
+      "width": 1.5,
+      "dash": "solid",
+      "routing": "orthogonal",
+      "start": "none",
+      "end": "open",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 9,
+      "bold": false,
+      "italic": false
+     },
+     "text": "",
+     "start_text": "0..*",
+     "end_text": "1",
+     "bend": 0.0,
+     "z": 19.0,
+     "group": null,
+     "chosen": [
+      1,
+      3
+     ],
+     "src": {
+      "id": "d934c117b298",
+      "port": null,
+      "x": 225.48,
+      "y": 612.0
+     },
+     "dst": {
+      "id": "ffe6b1d16611",
+      "port": null,
+      "x": 331.06,
+      "y": 628.0
+     }
+    },
+    {
+     "type": "connector",
+     "id": "7b04383ca462",
+     "style": {
+      "stroke": "#334155",
+      "width": 1.5,
+      "dash": "solid",
+      "routing": "orthogonal",
+      "start": "diamond",
+      "end": "none",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 9,
+      "bold": false,
+      "italic": false
+     },
+     "text": "",
+     "start_text": "1",
+     "end_text": "1..*",
+     "bend": 0.0,
+     "z": 18.0,
+     "group": null,
+     "chosen": [
+      3,
+      1
+     ],
+     "src": {
+      "id": "f88cd7f81692",
+      "port": null,
+      "x": 602.62,
+      "y": 612.0
+     },
+     "dst": {
+      "id": "ffe6b1d16611",
+      "port": null,
+      "x": 549.0,
+      "y": 628.0
+     }
+    },
+    {
+     "type": "connector",
+     "id": "2b44ad93464b",
+     "style": {
+      "stroke": "#334155",
+      "width": 1.5,
+      "dash": "solid",
+      "routing": "orthogonal",
+      "start": "diamond_filled",
+      "end": "none",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 9,
+      "bold": false,
+      "italic": false
+     },
+     "text": "",
+     "start_text": "1",
+     "end_text": "1..*",
+     "bend": 0.0,
+     "z": 17.0,
+     "group": null,
+     "chosen": [
+      2,
+      0
+     ],
+     "src": {
+      "id": "77feb86c856d",
+      "port": null,
+      "x": 205.0,
+      "y": 410.0
+     },
+     "dst": {
+      "id": "d934c117b298",
+      "port": null,
+      "x": 132.74,
+      "y": 560.0
+     }
+    },
+    {
+     "type": "connector",
+     "id": "adde1d194e35",
+     "style": {
+      "stroke": "#334155",
+      "width": 1.5,
+      "dash": "dash",
+      "routing": "orthogonal",
+      "start": "none",
+      "end": "open",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 9,
+      "bold": false,
+      "italic": false
+     },
+     "text": "<<use>>",
+     "start_text": "",
+     "end_text": "",
+     "bend": 0.0,
+     "z": 16.0,
+     "group": null,
+     "chosen": [
+      5,
+      2
+     ],
+     "src": {
+      "id": "77feb86c856d",
+      "port": 5,
+      "x": 287.5,
+      "y": 242.0
+     },
+     "dst": {
+      "id": "b98e5e59730b",
+      "port": 2,
+      "x": 560.0,
+      "y": 166.0
+     }
+    },
+    {
+     "type": "connector",
+     "id": "f0b7261b60c5",
+     "style": {
+      "stroke": "#334155",
+      "width": 1.5,
+      "dash": "solid",
+      "routing": "orthogonal",
+      "start": "none",
+      "end": "none",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 9,
+      "bold": false,
+      "italic": false
+     },
+     "text": "faz",
+     "start_text": "1",
+     "end_text": "0..*",
+     "bend": 0.0,
+     "z": 15.0,
+     "group": null,
+     "chosen": [
+      3,
+      1
+     ],
+     "src": {
+      "id": "ac9cc9db493f",
+      "port": null,
+      "x": 560.0,
+      "y": 302.0
+     },
+     "dst": {
+      "id": "77feb86c856d",
+      "port": null,
+      "x": 370.0,
+      "y": 326.0
+     }
+    },
+    {
+     "type": "connector",
+     "id": "7370e9415ff7",
+     "style": {
+      "stroke": "#334155",
+      "width": 1.5,
+      "dash": "dash",
+      "routing": "orthogonal",
+      "start": "none",
+      "end": "triangle",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 9,
+      "bold": false,
+      "italic": false
+     },
+     "text": "",
+     "start_text": "",
+     "end_text": "",
+     "bend": 0.0,
+     "z": 14.0,
+     "group": null,
+     "chosen": [
+      0,
+      2
+     ],
+     "src": {
+      "id": "77feb86c856d",
+      "port": null,
+      "x": 205.0,
+      "y": 242.0
+     },
+     "dst": {
+      "id": "782aa35093be",
+      "port": null,
+      "x": 237.74,
+      "y": 132.0
+     }
+    },
+    {
+     "type": "connector",
+     "id": "07c82f8e7ad7",
+     "style": {
+      "stroke": "#334155",
+      "width": 1.5,
+      "dash": "solid",
+      "routing": "orthogonal",
+      "start": "none",
+      "end": "triangle",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 9,
+      "bold": false,
+      "italic": false
+     },
+     "text": "",
+     "start_text": "",
+     "end_text": "",
+     "bend": 0.0,
+     "z": 13.0,
+     "group": null,
+     "chosen": [
+      0,
+      2
+     ],
+     "src": {
+      "id": "af295566b27d",
+      "port": null,
+      "x": 984.73,
+      "y": 475.0
+     },
+     "dst": {
+      "id": "c70434d54795",
+      "port": null,
+      "x": 984.73,
+      "y": 359.0
+     }
+    },
+    {
+     "type": "connector",
+     "id": "c6cf1e072174",
+     "style": {
+      "stroke": "#334155",
+      "width": 1.5,
+      "dash": "solid",
+      "routing": "orthogonal",
+      "start": "none",
+      "end": "triangle",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 9,
+      "bold": false,
+      "italic": false
+     },
+     "text": "",
+     "start_text": "",
+     "end_text": "",
+     "bend": 0.0,
+     "z": 12.0,
+     "group": null,
+     "chosen": [
+      0,
+      2
+     ],
+     "src": {
+      "id": "c70434d54795",
+      "port": null,
+      "x": 984.73,
+      "y": 255.0
+     },
+     "dst": {
+      "id": "22b0121ebeff",
+      "port": null,
+      "x": 984.73,
+      "y": 160.0
+     }
+    },
+    {
+     "type": "connector",
+     "id": "15f9e8414762",
+     "style": {
+      "stroke": "#334155",
+      "width": 1.5,
+      "dash": "solid",
+      "routing": "orthogonal",
+      "start": "none",
+      "end": "triangle",
+      "text_color": "#1F2937",
+      "font": "Segoe UI",
+      "size": 9,
+      "bold": false,
+      "italic": false
+     },
+     "text": "",
+     "start_text": "",
+     "end_text": "",
+     "bend": 0.0,
+     "z": 11.0,
+     "group": null,
+     "chosen": [
+      1,
+      3
+     ],
+     "src": {
+      "id": "ac9cc9db493f",
+      "port": null,
+      "x": 795.92,
+      "y": 302.0
+     },
+     "dst": {
+      "id": "22b0121ebeff",
+      "port": null,
+      "x": 884.45,
+      "y": 100.0
+     }
+    }
+   ]
+  }
+ ],
+ "resources": {}
+}

@@ -1,0 +1,17 @@
+name: Build Windows
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt pyinstaller
+      - run: pyinstaller --noconfirm Fluxa.spec
+      - run: choco install innosetup -y --no-progress
+      - run: '& "C:\Program Files (x86)\Inno Setup 6\ISCC.exe" installer.iss'
+      - uses: actions/upload-artifact@v4
+        with: { name: Fluxa-Setup, path: Output/Fluxa-Setup.exe }
+      - uses: actions/upload-artifact@v4
+        with: { name: Fluxa-portatil, path: dist/Fluxa }

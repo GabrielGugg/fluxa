@@ -1,0 +1,8 @@
+{"app":"Fluxa","version":1,"pages":[{"name":"Fluxo ERP","items":[
+{"type":"shape","id":"lane1","shape":"lane_h","x":450,"y":100,"w":900,"h":180,"z":0,"text":"Vendas"},
+{"type":"shape","id":"ini","shape":"fc_terminator","x":120,"y":100,"z":1,"text":"Início"},
+{"type":"shape","id":"p1","shape":"fc_process","x":320,"y":100,"z":2,"text":"Cadastrar pedido"},
+{"type":"shape","id":"d1","shape":"fc_decision","x":540,"y":100,"z":3,"text":"Cliente tem crédito?","style":{"fill":"#FEF9C3"}},
+{"type":"connector","id":"c1","z":10,"text":"","src":{"id":"ini","port":null,"x":0,"y":0},"dst":{"id":"p1","port":null,"x":0,"y":0}},
+{"type":"connector","id":"c2","z":11,"text":"Sim","style":{"end":"arrow"},"src":{"id":"p1","port":1,"x":0,"y":0},"dst":{"id":"d1","port":3,"x":0,"y":0}}
+]}]}

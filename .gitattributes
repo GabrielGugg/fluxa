@@ -1,0 +1,14 @@
+* text=auto
+*.bat text eol=crlf
+*.iss text eol=crlf
+*.py text eol=lf
+*.md text eol=lf
+*.fluxa text eol=lf
+*.vsdx binary
+*.vsdm binary
+*.vstx binary
+*.vssx binary
+*.vsd binary
+*.vdw binary
+*.png binary
+*.ico binary
